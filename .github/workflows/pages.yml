@@ -1,4 +1,5 @@
 name: Deploy Overworld to GitHub Pages
+# Publish the complete static site whenever main changes.
 on:
   push:
     branches: ["main"]
