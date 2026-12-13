@@ -19,7 +19,7 @@
 <button class="category" data-topic="Bloques"><span class="arrow">↗</span><span class="cat-icon">🧱</span><strong>Bloques y objetos</strong><small>Materiales, herramientas y recursos</small></button>
 <button class="category" data-topic="Redstone"><span class="arrow">↗</span><span class="cat-icon">🔴</span><strong>Redstone</strong><small>Circuitos, mecanismos y granjas</small></button>
 <button class="category" data-topic="Biomas"><span class="arrow">↗</span><span class="cat-icon">🌲</span><strong>Biomas y estructuras</strong><small>Todos los lugares que explorar</small></button>
-<button class="category" data-topic="Mobs"><span class="arrow">↗</span><span class="cat-icon">🐉</span><strong>Mobs</strong><small> criaturas, aldeanos y jefes</small></button>
+<button class="category" data-topic="Mobs"><span class="arrow">↗</span><span class="cat-icon">🐉</span><strong>Mobs</strong><small>Criaturas, aldeanos y jefes</small></button>
 <button class="category" data-topic="Encantamientos"><span class="arrow">↗</span><span class="cat-icon">✨</span><strong>Encantamientos</strong><small>Mejora tu equipo al máximo</small></button>
 <button class="category" data-topic="Pociones"><span class="arrow">↗</span><span class="cat-icon">🧪</span><strong>Alquimia</strong><small>Pociones y efectos</small></button>
 <button class="category" data-topic="Nether y End"><span class="arrow">↗</span><span class="cat-icon">🔥</span><strong>Nether y End</strong><small>Las otras dimensiones</small></button>
@@ -49,11 +49,13 @@ const topics={
 'Nether y End':'El Nether y el End son dimensiones con estructuras, recursos y desafíos exclusivos. Prepara equipo, comida, bloques y una ruta de vuelta antes de entrar.',
 'Construcción':'Combina paletas de bloques, profundidad, iluminación y siluetas. Alterna materiales, añade detalles funcionales y adapta la escala al entorno.'};
 Object.assign(topics, window.OVERWORLD_DATA.topics); Object.assign(articles, window.OVERWORLD_DATA.articles);
-const materials=[['','Vacío'],['🪵','Madera'],['🪨','Piedra'],['⛓️','Hierro'],['💎','Diamante'],['🧵','Hilo'],['🟥','Polvo de redstone'],['🟫','Ladrillo']];
+const materials=[['','Vacío'],['🪵','Tablones'],['🪄','Palos'],['🪨','Piedra'],['⛓️','Hierro'],['💎','Diamante'],['🧵','Hilo'],['🟥','Polvo de redstone'],['🟫','Ladrillo']];
 const recipes=[
-{name:'Tablones',icon:'🪵',desc:'4 tablones',pattern:['🪵','','','','','','','',''],result:'🪵',out:'4 tablones'},
+{name:'4 tablones',icon:'🪵',desc:'4 tablones',pattern:['🪵','','','','','','','',''],result:'🪵',out:'4 tablones'},
 {name:'Mesa de trabajo',icon:'🛠️',desc:'Mesa de trabajo',pattern:['🪵','🪵','','🪵','🪵','','','',''],result:'🛠️',out:'Mesa de trabajo'},
-{name:'Pico de madera',icon:'⛏️',desc:'Pico de madera',pattern:['🪵','🪵','🪵','','🪾','','','🪾',''],result:'⛏️',out:'Pico de madera'},
+{name:'Palos',icon:'🪄',desc:'4 palos',pattern:['','🪵','','','🪵','','','',''],result:'🪄',out:'4 palos'},
+{name:'Pico de madera',icon:'⛏️',desc:'Pico de madera',pattern:['🪵','🪵','🪵','','🪄','','','🪄',''],result:'⛏️',out:'Pico de madera'},
+{name:'Pico de piedra',icon:'⛏️',desc:'Pico de piedra',pattern:['🪨','🪨','🪨','','🪄','','','🪄',''],result:'⛏️',out:'Pico de piedra'},
 {name:'Bloque de hierro',icon:'⬜',desc:'Bloque de hierro',pattern:['⛓️','⛓️','⛓️','⛓️','⛓️','⛓️','⛓️','⛓️','⛓️'],result:'⬜',out:'Bloque de hierro'},
 {name:'Bloque de diamante',icon:'💠',desc:'Bloque de diamante',pattern:['💎','💎','💎','💎','💎','💎','💎','💎','💎'],result:'💠',out:'Bloque de diamante'}
 ];
