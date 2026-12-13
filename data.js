@@ -66,6 +66,26 @@ potions: [
 {name:"Curación",ingredient:"Sandía reluciente",effect:"Restaura salud al instante."},
 {name:"Regeneración",ingredient:"Lágrima de ghast",effect:"Recupera salud durante un tiempo."}
 ],
+structures: [
+{name:"Aldea",icon:"🏘️",detail:"Asentamiento con casas, aldeanos y puntos de trabajo. Su aspecto depende del bioma."},
+{name:"Fortaleza del Nether",icon:"🏰",detail:"Estructura del Nether donde aparecen blazes y esqueletos wither."},
+{name:"Bastión en ruinas",icon:"🧱",detail:"Estructura del Nether habitada por piglins y con cofres de botín."},
+{name:"Mina abandonada",icon:"🚂",detail:"Red de túneles con raíles, cofres y generadores de arañas de cueva."},
+{name:"Templo del desierto",icon:"🏜️",detail:"Estructura parcialmente enterrada en arena con una cámara de botín protegida."},
+{name:"Monumento oceánico",icon:"🌊",detail:"Estructura submarina custodiada por guardianes y guardianes ancianos."},
+{name:"Ciudad antigua",icon:"🌑",detail:"Estructura de la oscuridad profunda con sensores y chilladores de sculk."},
+{name:"Fortaleza",icon:"🧭",detail:"Estructura subterránea que contiene el portal del End."}
+],
+equipment: [
+{name:"Escudo",icon:"🛡️",detail:"Bloquea muchos ataques frontales. Se fabrica con tablones y un lingote de hierro."},
+{name:"Arco",icon:"🏹",detail:"Arma a distancia que utiliza flechas y admite varios encantamientos."},
+{name:"Ballesta",icon:"🎯",detail:"Arma a distancia que puede cargarse y disparar flechas o cohetes."},
+{name:"Cubo",icon:"🪣",detail:"Permite transportar agua, lava, leche y algunas criaturas acuáticas."},
+{name:"Elytra",icon:"🪽",detail:"Equipo que permite planear. Se encuentra en barcos del End asociados a ciudades del End."},
+{name:"Tridente",icon:"🔱",detail:"Arma que puede usarse cuerpo a cuerpo o lanzarse."},
+{name:"Mesa de encantamientos",icon:"📘",detail:"Permite aplicar encantamientos usando lapislázuli y niveles de experiencia."},
+{name:"Yunque",icon:"⚒️",detail:"Combina objetos y libros, repara equipo y permite renombrar objetos."}
+],
 speedrun: [
 "Practica el movimiento, los atajos de inventario y el crafteo rápido.",
 "Aprende a gestionar comida, hierro, escudo y cubo de agua.",
